@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarValue AI</title>
+  <link rel="stylesheet" href="/static/style.css?v=3" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="logo">CV</div>
+      <div>
+        <h1>CarValue AI</h1>
+        <p id="status">Used Car Price Predictor</p>
+      </div>
+    </header>
+
+    <main id="chatBox" class="chat-box">
+      <div class="bot-row">
+        <div class="avatar">CV</div>
+        <div class="bot-message">
+          Hi! I'm <b>CarValue AI</b> - I can estimate the resale value of any used car in seconds.
+          <br><br>
+          Tell me about your car and I'll give you a data-driven price estimate.
+        </div>
+      </div>
+    </main>
+
+    <form id="chatForm" class="chat-input">
+      <input id="userInput" type="text" placeholder="Type your answer..." autocomplete="off" />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="/static/script.js?v=3"></script>
+</body>
+</html>
